@@ -1,0 +1,67 @@
+{
+  "experiment": "Five distinct grouped12source/4target random splits",
+  "created_utc": "2026-11-27T02:14:28.877302+00:00",
+  "split_sampling_seed": 20261127,
+  "training_seed": 20261014,
+  "same_training_seed_to_isolate_split_variation": true,
+  "run_count": 5,
+  "eligible_distinct_splits": 16,
+  "eligible_splits_covering_all3modalities": 2,
+  "sampling": "Retain the previously randomized first split. Uniformly draw one set of four additional distinct eligible splits, conditioned on their union covering all11testable sequences. Each test set has at least2modalities. Sampling uses acquisition metadata only, no metrics.",
+  "balanced_sets": 711,
+  "chosen_balanced_set_index": 37,
+  "testable_sequences": [
+    "Shore_01",
+    "Shore_02",
+    "Shore_03",
+    "Shore_04",
+    "UAV_IR_01",
+    "UAV_IR_02",
+    "UAV_V_01",
+    "UAV_V_02",
+    "UAV_V_03",
+    "UAV_V_07",
+    "UAV_V_08"
+  ],
+  "always_source_sequences": [
+    "UAV_IR_03",
+    "UAV_IR_04",
+    "UAV_V_04",
+    "UAV_V_05",
+    "UAV_V_06"
+  ],
+  "reason_always_source": "G08contains5sequences; it cannot be held out intact within exactly4targets.",
+  "all_rounds_source_selected": true,
+  "algorithm": "Same verifiedV3/R4, not selective-memory prototype",
+  "target_reporting": "Do not parse new target references until all four new rounds have frozen predictions.",
+  "statistics": "Per-split metrics, arithmetic mean and sample SD across5splits, paired split differences; overlapping test sets are not independent external replicates.",
+  "all_results_retained": true,
+  "development_benchmark": true,
+  "code_provenance": {
+    "common.py": {
+      "source_sha256": "70307068882356bc7ee651195a6c3510dcc2bd2bd7ba2607a1e83380ab4be1df",
+      "run_sha256": "5a119d554385b27366dd741e4c10874acb351743cbfa198816603bf9c7fcca12",
+      "algorithm_changed": false
+    },
+    "train.py": {
+      "source_sha256": "03a5568e9b0859415e0a42cc20aac68e205e35f3b66d158a692689382c2df7ec",
+      "run_sha256": "03a5568e9b0859415e0a42cc20aac68e205e35f3b66d158a692689382c2df7ec",
+      "algorithm_changed": false
+    },
+    "select.py": {
+      "source_sha256": "34df724c0ca63a84784af3a5e6eb20f289228f26bb9749d971dc4b01b648b02c",
+      "run_sha256": "34df724c0ca63a84784af3a5e6eb20f289228f26bb9749d971dc4b01b648b02c",
+      "algorithm_changed": false
+    },
+    "targets.py": {
+      "source_sha256": "ef9d91413eb7c81f794c24d14f3672a9ef6e02639ceb24bc81e7d56657d42c8d",
+      "run_sha256": "ef9d91413eb7c81f794c24d14f3672a9ef6e02639ceb24bc81e7d56657d42c8d",
+      "algorithm_changed": false
+    },
+    "analyze.py": {
+      "source_sha256": "a68513625bd724715c808a5ba1aa51437a803a3392d7c8cc8f74ff8c6e87a294",
+      "run_sha256": "a68513625bd724715c808a5ba1aa51437a803a3392d7c8cc8f74ff8c6e87a294",
+      "algorithm_changed": false
+    }
+  }
+}

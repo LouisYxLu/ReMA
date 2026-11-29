@@ -1,0 +1,36 @@
+{
+  "id": "R01",
+  "sources": [
+    "Shore_02",
+    "Shore_03",
+    "Shore_04",
+    "UAV_IR_03",
+    "UAV_IR_04",
+    "UAV_V_01",
+    "UAV_V_02",
+    "UAV_V_04",
+    "UAV_V_05",
+    "UAV_V_06",
+    "UAV_V_07",
+    "UAV_V_08"
+  ],
+  "targets": [
+    "Shore_01",
+    "UAV_IR_01",
+    "UAV_IR_02",
+    "UAV_V_03"
+  ],
+  "source_groups": [
+    "G01",
+    "G05",
+    "G06",
+    "G07",
+    "G08"
+  ],
+  "target_groups": [
+    "G02",
+    "G03",
+    "G04"
+  ],
+  "reuse_completed_run": true
+}

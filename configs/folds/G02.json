@@ -1,0 +1,39 @@
+{
+  "fold": "G02",
+  "sources": [
+    "Shore_01",
+    "Shore_02",
+    "Shore_03",
+    "Shore_04",
+    "UAV_IR_03",
+    "UAV_IR_04",
+    "UAV_V_01",
+    "UAV_V_02",
+    "UAV_V_03",
+    "UAV_V_04",
+    "UAV_V_05",
+    "UAV_V_06",
+    "UAV_V_07",
+    "UAV_V_08"
+  ],
+  "targets": [
+    "UAV_IR_01",
+    "UAV_IR_02"
+  ],
+  "audit": {
+    "gain": 1,
+    "mode": "legacy"
+  },
+  "neural": "safe",
+  "refresh": true,
+  "setting": {
+    "bias": 2,
+    "competition": 0.0,
+    "positive": 32.0,
+    "rule": "all",
+    "weight": 0.25
+  },
+  "target_labels_used": false,
+  "selector_physical_prior": false,
+  "hold_unresolved": true
+}

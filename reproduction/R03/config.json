@@ -1,0 +1,37 @@
+{
+  "audit": {
+    "gain": 1,
+    "mode": "legacy"
+  },
+  "neural": "trained",
+  "refresh": true,
+  "setting": {
+    "bias": 2,
+    "competition": 0.0,
+    "positive": 32.0,
+    "rule": "global",
+    "weight": 0.25
+  },
+  "sources": [
+    "Shore_01",
+    "Shore_03",
+    "UAV_IR_03",
+    "UAV_IR_04",
+    "UAV_V_01",
+    "UAV_V_02",
+    "UAV_V_03",
+    "UAV_V_04",
+    "UAV_V_05",
+    "UAV_V_06",
+    "UAV_V_07",
+    "UAV_V_08"
+  ],
+  "targets": [
+    "Shore_02",
+    "Shore_04",
+    "UAV_IR_01",
+    "UAV_IR_02"
+  ],
+  "hold_unresolved": true,
+  "selector_physical_prior": true
+}

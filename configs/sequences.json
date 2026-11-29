@@ -1,0 +1,130 @@
+{
+  "Shore_03": {
+    "fold": "G01",
+    "platform": "Shore",
+    "frames": 360,
+    "start": "2001-01-03T00:00:00",
+    "duration_seconds": 1800,
+    "sample_seconds": 5
+  },
+  "UAV_IR_01": {
+    "fold": "G02",
+    "platform": "UAV_IR",
+    "frames": 192,
+    "start": "2001-01-13T00:00:00",
+    "duration_seconds": 960,
+    "sample_seconds": 5
+  },
+  "UAV_IR_02": {
+    "fold": "G02",
+    "platform": "UAV_IR",
+    "frames": 182,
+    "start": "2001-01-14T00:00:00",
+    "duration_seconds": 910,
+    "sample_seconds": 5
+  },
+  "Shore_01": {
+    "fold": "G03",
+    "platform": "Shore",
+    "frames": 360,
+    "start": "2001-01-01T00:00:00",
+    "duration_seconds": 1800,
+    "sample_seconds": 5
+  },
+  "UAV_V_03": {
+    "fold": "G04",
+    "platform": "UAV_V",
+    "frames": 319,
+    "start": "2001-01-07T00:00:00",
+    "duration_seconds": 1595,
+    "sample_seconds": 5
+  },
+  "UAV_V_07": {
+    "fold": "G05",
+    "platform": "UAV_V",
+    "frames": 188,
+    "start": "2001-01-11T00:00:00",
+    "duration_seconds": 940,
+    "sample_seconds": 5
+  },
+  "UAV_V_08": {
+    "fold": "G05",
+    "platform": "UAV_V",
+    "frames": 194,
+    "start": "2001-01-12T00:00:00",
+    "duration_seconds": 970,
+    "sample_seconds": 5
+  },
+  "Shore_02": {
+    "fold": "G06",
+    "platform": "Shore",
+    "frames": 360,
+    "start": "2001-01-02T00:00:00",
+    "duration_seconds": 1800,
+    "sample_seconds": 5
+  },
+  "Shore_04": {
+    "fold": "G06",
+    "platform": "Shore",
+    "frames": 360,
+    "start": "2001-01-04T00:00:00",
+    "duration_seconds": 1800,
+    "sample_seconds": 5
+  },
+  "UAV_V_01": {
+    "fold": "G07",
+    "platform": "UAV_V",
+    "frames": 153,
+    "start": "2001-01-05T00:00:00",
+    "duration_seconds": 765,
+    "sample_seconds": 5
+  },
+  "UAV_V_02": {
+    "fold": "G07",
+    "platform": "UAV_V",
+    "frames": 206,
+    "start": "2001-01-06T00:00:00",
+    "duration_seconds": 1030,
+    "sample_seconds": 5
+  },
+  "UAV_IR_03": {
+    "fold": "G08",
+    "platform": "UAV_IR",
+    "frames": 216,
+    "start": "2001-01-17T00:00:00",
+    "duration_seconds": 1080,
+    "sample_seconds": 5
+  },
+  "UAV_IR_04": {
+    "fold": "G08",
+    "platform": "UAV_IR",
+    "frames": 217,
+    "start": "2001-01-16T00:00:00",
+    "duration_seconds": 1085,
+    "sample_seconds": 5
+  },
+  "UAV_V_04": {
+    "fold": "G08",
+    "platform": "UAV_V",
+    "frames": 208,
+    "start": "2001-01-08T00:00:00",
+    "duration_seconds": 1040,
+    "sample_seconds": 5
+  },
+  "UAV_V_05": {
+    "fold": "G08",
+    "platform": "UAV_V",
+    "frames": 188,
+    "start": "2001-01-09T00:00:00",
+    "duration_seconds": 940,
+    "sample_seconds": 5
+  },
+  "UAV_V_06": {
+    "fold": "G08",
+    "platform": "UAV_V",
+    "frames": 289,
+    "start": "2001-01-10T00:00:00",
+    "duration_seconds": 1445,
+    "sample_seconds": 5
+  }
+}

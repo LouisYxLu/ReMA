@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use ReMA, please cite the associated manuscript."
+type: software
+title: "ReMA: Self-Calibrating Cross-Modal Vessel Association in Maritime IoT via Continual Evidence Learning"
+url: "https://github.com/LouisYxLu/ReMA"
+repository-code: "https://github.com/LouisYxLu/ReMA"
+authors:
+  - family-names: Lu
+    given-names: Yuxu
+  - family-names: Zhang
+    given-names: Jingming
+  - family-names: Li
+    given-names: Xiaoyu
+  - family-names: Ding
+    given-names: Haifeng
+  - family-names: Yang
+    given-names: Dong
+abstract: "Frozen-model vessel association with adaptive spatial initialization and revisable identity evidence for shore cameras and hovering UAVs. Dataset files are distributed separately."
+keywords:
+  - vessel association
+  - maritime IoT
+  - AIS
+  - unmanned aerial vehicle
+  - revisable memory
